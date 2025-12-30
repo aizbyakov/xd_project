@@ -1,0 +1,21 @@
+{
+  "format_version": 1,
+  "name": "4-Basis",
+  "description": "4d Basis with origin at (0, 0, 0, 0) axis length 1",
+  "dimensions": 4,
+  "originShift": [0, 0, 0, 0],
+  "vertices": [
+    [0, 0, 0, 0],
+    [1, 0, 0, 0],
+    [0, 1, 0, 0],
+    [0, 0, 1, 0],
+
+    [0, 0, 0, 1]
+  ],
+  "edges": [
+    [0, 1],
+    [0, 2],
+    [0, 3],
+    [0, 4]
+  ]
+}
