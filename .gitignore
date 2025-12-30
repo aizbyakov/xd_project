@@ -8,10 +8,8 @@
 .settings
 
 # Idea
-.idea
-*.iml
-*.iws
-*.ipr
+.idea/vcs.xml
+.idea/uiDesigner.xml
 
 # OS
 Thumbs.db
